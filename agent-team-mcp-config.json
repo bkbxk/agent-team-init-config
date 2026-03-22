@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "name": "默认mcp",
+      "kind": "public_repo",
+      "location": "https://github.com/bkbxk/agent-team-init-config.git"
+    }
+  ]
+}

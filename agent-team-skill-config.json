@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "name": "superpowers",
+      "kind": "public_repo",
+      "location": "https://github.com/obra/superpowers.git"
+    },
+    {
+      "name": "anthropics-skills",
+      "kind": "public_repo",
+      "location": "https://github.com/anthropics/skills.git"
+    }
+  ]
+}

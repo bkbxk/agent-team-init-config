@@ -1,0 +1,15 @@
+{
+  "id": "normal",
+  "type_name": "通用",
+  "desc": "全能助手",
+  "definition": "全能助手",
+  "mcp": [
+    { "source": "https://github.com/bkbxk/agent-team-init-config.git", "name": "context7" }
+  ],
+  "skills": [
+    { "source": "https://github.com/anthropics/skills.git", "name": "docx" },
+    { "source": "https://github.com/anthropics/skills.git", "name": "pdf" },
+    { "source": "https://github.com/anthropics/skills.git", "name": "pptx" },
+    { "source": "https://github.com/anthropics/skills.git", "name": "xlsx" }
+  ]
+}
